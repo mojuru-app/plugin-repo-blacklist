@@ -1,0 +1,12 @@
+[
+  {
+    "host": "git.luna-app.eu",
+    "path": ["ibro", "services"],
+    "reason": ""
+  },
+  {
+    "host": "git.luna-app.eu",
+    "path": ["Cufiy", "sora-modules"],
+    "reason": ""
+  }
+]
